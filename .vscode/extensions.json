@@ -1,0 +1,20 @@
+{
+  "recommendations": [
+    "yzhang.markdown-all-in-one",
+    "DavidAnson.vscode-markdownlint",
+    "bierner.markdown-mermaid",
+    "mglst.selkie",
+    "redhat.vscode-yaml",
+    "streetsidesoftware.code-spell-checker",
+    "PhilHindle.errorlens",
+    "42Crunch.vscode-openapi",
+    "esbenp.prettier-vscode",
+    "editorconfig.editorconfig",
+    "ciarant.vscode-structurizr",
+    "mhutchie.git-graph",
+    "donjayamanne.githistory"
+  ],
+  "unwantedRecommendations": [
+    "aleksandardev.vscode-sequence-diagrams"
+  ]
+}

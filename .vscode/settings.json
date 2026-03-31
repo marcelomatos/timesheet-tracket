@@ -1,0 +1,41 @@
+{
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "editor.wordWrap": "on",
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "editor.rulers": [
+    100
+  ],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.markdownlint": "explicit"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one",
+    "editor.formatOnSave": true,
+    "editor.wordWrap": "bounded",
+    "editor.wordWrapColumn": 100,
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": true,
+      "other": "off"
+    },
+    "files.trimTrailingWhitespace": false,
+    "editor.minimap.enabled": false
+  },
+  "markdown.preview.scrollPreviewWithEditor": true,
+  "markdown.preview.scrollEditorWithPreview": true,
+  "markdown.preview.breaks": true,
+  "markdown.extension.toc.updateOnSave": true,
+  "markdown.extension.list.indentationSize": "inherit",
+  "markdownlint.run": "onSave",
+  "cSpell.enabled": true,
+  "yaml.validate": true,
+  "yaml.format.enable": true,
+  "yaml.hover": true,
+  "yaml.completion": true,
+  "errorLens.enabled": true,
+  "errorLens.messageEnabled": true,
+  "errorLens.statusBarMessageEnabled": true
+}

@@ -1,0 +1,45 @@
+{
+  "name": "project-development-agents",
+  "version": "0.1.0",
+  "description": "Colecao completa de agentes para iniciar, planejar, estruturar, construir, validar e evoluir projetos de software.",
+  "author": {
+    "name": "Codex",
+    "email": "support@openai.com",
+    "url": "https://openai.com/"
+  },
+  "homepage": "https://openai.com/",
+  "repository": "https://openai.com/",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "planning",
+    "architecture",
+    "qa",
+    "devops",
+    "project"
+  ],
+  "interface": {
+    "displayName": "Project Development Agents",
+    "shortDescription": "Time completo de agentes para levar um projeto do planejamento ate a operacao.",
+    "longDescription": "Instala um plugin local com um catalogo operacional de agentes especializados para descoberta, requisitos, arquitetura, UX, implementacao, QA, seguranca, release e manutencao.",
+    "developerName": "Codex",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "defaultPrompt": [
+      "Monte o kickoff do projeto usando o agente Orchestrator e o Product Strategist.",
+      "Escolha os agentes certos para planejar um MVP com backlog e arquitetura.",
+      "Adapte esse catalogo de agentes para o meu projeto atual."
+    ],
+    "brandColor": "#1F5EFF",
+    "composerIcon": "./assets/agents-icon.svg",
+    "logo": "./assets/agents-logo.svg",
+    "screenshots": []
+  }
+}

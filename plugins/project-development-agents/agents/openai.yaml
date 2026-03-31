@@ -1,0 +1,10 @@
+interface:
+  display_name: "Project Development Agents"
+  short_description: "Catalogo completo de agentes para iniciar projetos e conduzir entregas do plano a manutencao"
+  icon_small: "./assets/agents-icon.svg"
+  icon_large: "./assets/agents-logo.svg"
+  brand_color: "#1F5EFF"
+  default_prompt: "Use $project-development-agents para escolher, adaptar e operar um time completo de agentes de desenvolvimento para este projeto."
+
+policy:
+  allow_implicit_invocation: true
